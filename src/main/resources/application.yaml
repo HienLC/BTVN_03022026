@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: demo
+  datasource:
+    url: jdbc:mysql://localhost:3306/ManaProduct
+    username: root
+    password: Huongthoa051022@
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
